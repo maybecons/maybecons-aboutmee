@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SAKURA PETAL CONTAINER -->
+    <div class="sakura-container" id="sakura-container"></div>
+
+    <!-- BACKGROUND ATMOSPHERE (Sky & Mountain Silhouette) -->
+    <div class="scenery-bg">
+        <div class="mountain"></div>
+    </div>
+
+    <!-- 1. THE ENTER SCREEN OVERLAY -->
+    <input type="checkbox" id="enter-trigger">
+    
+    <label for="enter-trigger" class="enter-screen">
+        <div class="enter-content">
+            <span class="enter-text">Click to Enter</span>
+        </div>
+    </label>
+
+    <!-- 2. MAIN PROFILE CONTENT -->
+    <div class="split-container">
+        
+        <!-- LEFT SIDE: Spotify Player Element -->
+        <div class="left-side">
+            <iframe 
+                style="border-radius:12px" 
+                src="https://open.spotify.com/embed/track/4VqPOruuBRv81ZdkrOI16g?utm_source=generator&theme=0" 
+                width="100%" 
+                height="352" 
+                frameBorder="0" 
+                allowfullscreen="" 
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <!-- RIGHT SIDE: Your Description & Social Links Box -->
+        <div class="right-side">
+            <div class="card">
+                <h1>@maybecons</h1>
+                <p class="description">Welcome to my Profile!</p>
+                
+                <div class="about-me-text">
+                    <p>hey there! my names cons, i make games on roblox, and currently planning to make a game called "silent breach". i love to program, and thats about it.</p>
+                </div>
+
+                <div class="links">
+                    <a href="#" class="btn">Discord Server</a>
+                    <a href="#" class="btn">TikTok</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SAKURA GENERATOR SCRIPT -->
+    <script>
+        const container = document.getElementById('sakura-container');
+        const petalCount = 30; // Number of petals on screen
+
+        for (let i = 0; i < petalCount; i++) {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            
+            // Randomize starting positions, sizes, and animation speeds
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.width = Math.random() * 10 + 6 + 'px';
+            petal.style.height = Math.random() * 8 + 5 + 'px';
+            petal.style.animationDuration = Math.random() * 5 + 5 + 's'; 
+            petal.style.animationDelay = Math.random() * 5 + 's';
+            
+            container.appendChild(petal);
+        }
+    </script>
+</body>
+</html>
